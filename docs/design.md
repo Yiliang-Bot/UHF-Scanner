@@ -156,9 +156,9 @@ Reference phone: iPhone 16 Pro, 149.6 x 71.5 x 8.25 mm, 199 g
 (camera bump approx. 12.25 mm thick). Holder must also fit other
 phones, so it is adjustable rather than phone-specific.
 
-- **Decision updated (2026-12-11): sled-deck phone placement following
+- **Decision updated (2026-12-11; tilt set to 12 degrees on 2026-12-12, see dimensions.md): sled-deck phone placement following
   Yiliang's reference photo.** Phone with case lies on the top deck,
-  long axis front-to-back, screen up tilted about 30 degrees toward
+  long axis front-to-back, screen up tilted about 12 degrees toward
   the operator, centered over the grip. This supersedes the earlier
   upright portrait holder.
 - Clamp range: width 65-85 mm, thickness 8-14 mm to allow a phone case.
