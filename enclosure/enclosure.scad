@@ -40,8 +40,8 @@ battery_d = 50;
 battery_l = 86;
 // Part that actually goes into the grip. Defaults are the whole-pack
 // numbers (conservative = bigger). Replace with measured stem values.
-stem_w = battery_w;
-stem_d = battery_d;
+stem_w = 48;
+stem_d = 51;
 cap_h = 20;          // base cap that stays outside the grip (TODO measure)
 stem_len = battery_l - cap_h;   // insertion depth
 socket_clearance = 0.4;         // 0.3-0.5 fit clearance, verify on prototype
